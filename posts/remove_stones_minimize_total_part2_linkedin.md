@@ -1,10 +1,10 @@
 # Beating the Heap: When Counting Buckets Wins...and When It Doesn't (Part 1 of 2) 🪣
 
-In Part 1, a max-heap solved Remove Stones to Minimize the Total in $\mathcal{O}(n + k \log n)$. But the problem has a hidden structure: pile sizes are **small integers** (up to 10,000 on LeetCode). That opens a different data structure.
+In Part 1, a max-heap solved Remove Stones to Minimize the Total in $\mathcal{O}(n + k \log n)$. But the problem has a hidden structure: pile sizes are **small integers**. That opens a different data structure.
 
 ---
 
-### 💡 The Idea: Count Piles by Size
+### 💡 The Idea: Bucket Piles by Size
 
 Instead of a heap of piles, keep an array where position $s$ stores how many piles currently have exactly $s$ stones. Then sweep from the largest size down to 2:
 

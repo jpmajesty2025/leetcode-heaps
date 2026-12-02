@@ -1,7 +1,7 @@
 # Why Halving the Biggest Number Is Always the Right Move ✂️
 
 **The Problem**:
-You're given an array of positive integers. In one operation, you can pick any number and replace it with exactly half its value (and you may pick the same, already-halved number again later). Return the minimum number of operations needed to reduce the array's sum by at least half.
+Given an array of positive integers. In one operation, pick any number and replace it with exactly half its value. Return the minimum number of operations needed to reduce the array's sum by at least half.
 
 The instinct is greedy: **always halve the largest value**. The array changes after every step, which is the signal for a **max-heap**.
 

@@ -1,7 +1,7 @@
-# Two Heaps, One Median: Solving Find Median from a Data Stream (Part 1 of 2) 🎯
+# Two Heaps, One Median: How To Find the Median from a Data Stream (Part 1 of 2) 🎯
 
 **The Problem**:
-Design a `MedianFinder` class that supports `addNum(num)` and `findMedian()` on a growing stream of integers. The median is the middle value of the sorted data, or the mean of the two middle values when the count is even.
+Design a `MedianFinder` class that supports `addNum(num)` and `findMedian()` on a growing stream of integers. The median is the middle value of the sorted data, or the mean of the two values straddling the middle when the count is even.
 
 Re-sorting on every query costs $\mathcal{O}(n \log n)$ per call. But here's the key observation: **we never need the whole sorted order. We only need the middle.**
 
@@ -16,7 +16,7 @@ Keep two heaps:
 
 If the halves stay balanced, the median is sitting right at the tops. No sorting is needed.
 
-Python's `heapq` is min-only (before 3.14), so the lower half stores negated values.
+Python's `heapq` is min-only (before 3.14), so the lower half stores negated values to simulate a max-heap.
 
 ---
 
