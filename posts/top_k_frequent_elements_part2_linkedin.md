@@ -1,6 +1,6 @@
-# "O(n) Beats O(n log k)", Until I Benchmarked It 🪣
+# "O(n) Beats O(n log k)", Right? Not so Fast! 🪣
 
-In Part 1, a size-$k$ min-heap solved Top K Frequent Elements in $\mathcal{O}(n + m \log k)$. But there's a textbook way to drop the log entirely: **bucket sort by frequency.**
+In Part 1, a size-$k$ min-heap solved Top K Frequent Elements in $\mathcal{O}(n + m \log k)$. But there's a textbook way to drop the log factor entirely: **bucket sort by frequency.**
 
 ---
 
